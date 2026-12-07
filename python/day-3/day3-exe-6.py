@@ -14,9 +14,10 @@
 #     else:
 #         print("Invalid Login")
 
+import getpass
 username=input("Enter username: ")
 if username == "admin":
-    password=input("Enter password: ")
+    password=getpass.getpass("Enter password: ")
     if password == "admin123":
         print("Admin login successful.")
     else:
