@@ -3,7 +3,7 @@ import random
 secret_number = random.randint(1, 100) #start - 1 and end - 100
 attempt = 0
 
-while True:
+while attempt < 10:
     guess = int(input("Guess the secret number between 1 and 100: "))
     attempt += 1
     
