@@ -1,12 +1,10 @@
-import getpass
+#import getpass
 import string
 
 username = input("Enter username: ")
 
 for attempt in range(1, 6):
-    password = getpass.getpass(
-        "Enter password (must include a special character): "
-    )
+    password = input("Enter password with at least one special character): ")
 
     has_special_character = False
 
